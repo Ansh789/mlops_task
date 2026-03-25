@@ -78,10 +78,10 @@ def write_metrics(output_path: str, payload: dict) -> None:
 
 def main():
     parser = argparse.ArgumentParser(description="MLOps batch signal pipeline")
-    parser.add_argument("--input", required=True, help="Path to input CSV")
-    parser.add_argument("--config", required=True, help="Path to config YAML")
-    parser.add_argument("--output", required=True, help="Path to output metrics JSON")
-    parser.add_argument("--log-file", required=True, help="Path to log file")
+    parser.add_argument("--input", default="data.csv", help="Path to input CSV")
+    parser.add_argument("--config", default="config.yaml", help="Path to config YAML")
+    parser.add_argument("--output", default="metrics.json", help="Path to output metrics JSON")
+    parser.add_argument("--log-file", default="run.log", help="Path to log file")
     args = parser.parse_args()
 
     logger = setup_logging(args.log_file)

@@ -22,3 +22,15 @@
 2026-03-25 13:31:12,846 [INFO] Metrics written to: metrics.json
 2026-03-25 13:31:12,846 [INFO] Metrics summary: {"version": "v1", "rows_processed": 9996, "metric": "signal_rate", "value": 0.4991, "latency_ms": 30, "seed": 42, "status": "success"}
 2026-03-25 13:31:12,847 [INFO] Job completed successfully
+2026-03-25 15:32:37,564 [INFO] Job started
+2026-03-25 15:32:37,564 [INFO] Loading config from: config.yaml
+2026-03-25 15:32:37,580 [INFO] Config loaded — version=v1, seed=42, window=5
+2026-03-25 15:32:37,582 [INFO] Random seed set: 42
+2026-03-25 15:32:37,583 [INFO] Loading dataset from: data.csv
+2026-03-25 15:32:37,662 [INFO] Dataset loaded — rows=10000, columns=['open', 'high', 'low', 'close', 'volume']
+2026-03-25 15:32:37,662 [INFO] Computing rolling mean with window=5
+2026-03-25 15:32:37,689 [INFO] Rolling mean computed — rows after NaN drop: 9996
+2026-03-25 15:32:37,691 [INFO] Signal generated — signal_rate=0.4991
+2026-03-25 15:32:37,692 [INFO] Metrics written to: metrics.json
+2026-03-25 15:32:37,693 [INFO] Metrics summary: {"version": "v1", "rows_processed": 9996, "metric": "signal_rate", "value": 0.4991, "latency_ms": 126, "seed": 42, "status": "success"}
+2026-03-25 15:32:37,693 [INFO] Job completed successfully
